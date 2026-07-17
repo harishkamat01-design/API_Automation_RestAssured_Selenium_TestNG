@@ -1,0 +1,107 @@
+[RemoteTestNG] detected TestNG version 7.11.0
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+IdGenerated is:8542176
+HTTP/1.1 200 OK
+Date: Thu, 09 Jul 2026 06:00:35 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-abGbaofMs8klMx7KQSlMsQ=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+Etag: W/"6c827a503e17d0c3af2174c99a2d15ff"
+Feature-Policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-Ratelimit-Limit: 300
+X-Ratelimit-Remaining: 299
+X-Ratelimit-Reset: 0
+X-Request-Id: 6f1ed5c3-823d-4778-b4e7-fc01a3ea12a0
+X-Runtime: 0.012622
+X-Xss-Protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Cf-Cache-Status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=V5HDU3lob7rMHeJ9JYvT48aH233eYyFfMVq4kLoU1Dl6OWYx14l9XdqAOIknRIkS%2BcIvussvFs3zX1cqBweXNA84zUDo0zGSRDzEYC3zv3nuYWhoBmMNOAQF9PfcXpo%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: a1851bf0cbdeda31-MRS
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8542176,
+    "name": "Johnson Auer",
+    "email": "kelsie.wilderman@example.com",
+    "gender": "male",
+    "status": "inactive"
+}
+HTTP/1.1 200 OK
+Date: Thu, 09 Jul 2026 06:00:37 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: max-age=0, private, must-revalidate
+Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-OYNXzkcUDIsYzhrND3GDaw=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+Etag: W/"7430792358a393bd9a80bc878d94eba2"
+Feature-Policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-Ratelimit-Limit: 300
+X-Ratelimit-Remaining: 299
+X-Ratelimit-Reset: 0
+X-Request-Id: a0924cb2-1861-41f5-9e6d-8d169cfed51b
+X-Runtime: 0.016593
+X-Xss-Protection: 0
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Cf-Cache-Status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=2yixBLvCXRYBTqj37MKKgwhb64rmBJKMio9uCQ5cy5uV9TwJXaFFbqN2EOLUUHrfmZ01EWupmEiEf0PpponIxL0BnufJBSTG%2B0JL9jBdYEi5UWswQtH1BLMmmmXlK2M%3D"}]}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: a1851bfa58e99a62-MRS
+alt-svc: h3=":443"; ma=86400
+
+{
+    "id": 8542176,
+    "name": "Young Purdy DDS",
+    "email": "miranda.lowe@example.com",
+    "gender": "male",
+    "status": "active"
+}
+HTTP/1.1 204 No Content
+Date: Thu, 09 Jul 2026 06:00:37 GMT
+Connection: keep-alive
+Cache-Control: no-cache
+Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://pagead2.googlesyndication.com 'nonce-6i12lesM7/3iDrfOkeTq5A=='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://pagead2.googlesyndication.com https://ep1.adtrafficquality.google; frame-src https://googleads.g.doubleclick.net https://ep2.adtrafficquality.google https://www.google.com; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+Feature-Policy: camera 'none'; gyroscope 'none'; microphone 'none'; usb 'none'; fullscreen 'self'
+Referrer-Policy: strict-origin-when-cross-origin
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Origin
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-Ratelimit-Limit: 300
+X-Ratelimit-Remaining: 299
+X-Ratelimit-Reset: 0
+X-Request-Id: dc04d63e-7be2-4a79-8155-3dec80bd43e9
+X-Runtime: 0.017846
+X-Xss-Protection: 0
+Cf-Cache-Status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=jrD%2FLxQtRyat%2FuXFZAgWoLCKsx7EKhOyDDBcx5zg%2BKzVISXxPOpUkfRnK7jvaaBahKdoR9Y8fVhnHO0CyIYAQEf4teo8tq7xPn89DcP7QqndutdmXM1gMwXpoNrtN7g%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a1851c02bec14dd6-MRS
+alt-svc: h3=":443"; ma=86400
+
+===============================================
+Suite
+Total tests run: 4, Passes: 4, Failures: 0, Skips: 0
+===============================================
+

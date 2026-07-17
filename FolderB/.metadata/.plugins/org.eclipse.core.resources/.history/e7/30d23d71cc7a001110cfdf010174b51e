@@ -1,0 +1,33 @@
+package day007;
+
+import static io.restassured.RestAssured.*;
+import static io.restassured.matcher.RestAssuredMatchers.*;
+import static org.hamcrest.Matchers.*;
+import org.testng.annotations.Test;
+
+public class Authentication 
+{
+	@Test
+	void basicAuth() 
+	{
+		//data will be provided before the .given() method
+		
+		
+		 given() // Pre-Requisites
+		 		.auth().basic("postman", "password")   
+		 
+		.when() //Action or request body by the user
+		 .get("https://postman-echo.com/basic-auth")   
+		 
+		 
+		.then(); // Assertion and validation of the response body
+		
+		
+		
+		
+		System.out.println("Basic Authentication");
+	}
+	
+	
+
+}

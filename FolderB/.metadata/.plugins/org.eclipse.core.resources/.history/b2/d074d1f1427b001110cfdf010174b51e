@@ -1,0 +1,13 @@
+package day008;
+
+import org.testng.annotations.Test;
+
+public class GetUser 
+{
+	@Test
+	void test_getUser()
+	{
+		
+	}
+
+}

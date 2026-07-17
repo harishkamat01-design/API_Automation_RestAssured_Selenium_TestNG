@@ -1,0 +1,3 @@
+eclipse.preferences.version=1
+mcp={\n  "servers"\: {\n    "com.atlassian/atlassian-mcp-server"\: {\n      "type"\: "http",\n      "url"\: "https\://mcp.atlassian.com/v1/mcp",\n      "x-metadata"\: {\n        "registry"\: {\n          "api"\: {\n            "baseUrl"\: "https\://api.mcp.github.com",\n            "version"\: "v0.1"\n          },\n          "mcpServer"\: {\n            "name"\: "com.atlassian/atlassian-mcp-server",\n            "version"\: "1.1.2"\n          }\n        }\n      }\n    }\n  }\n}
+mcpToolsModeStatus={"agent-mode"\:{"Built-in Tools"\:{}}}

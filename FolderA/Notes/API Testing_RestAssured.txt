@@ -1,0 +1,134 @@
+API Testing | RestAssured
+
+
+
+[YouTube Video - OM4mr3PKgcQ](https://www.youtube.com/watch?v=OM4mr3PKgcQ)**Session 1: API Testing | RestAssured | Introduction | Environment Setup | HTTP Methods**
+
+**Postman - Manual API Testing
+Selenium (TestNG FW) - Automation Testing using RestAssured (library), uses the BDD (Behavioural Data Driven) approach of writing test cases in Gherkin Style, which has** 
+
+**given() - prerequisite
+.when() - request
+.then(); - validation of response**
+
+**For the data part, we use HashMap.**
+
+
+Rest Assured is an API(library) through which we can automate REST API's.
+
+Downloading the jar files and attaching them to your Projects so that we can get some 
+
+**Pre-requisite**:
+
+1. Eclipse IDE bundled with Java 9+
+2. TestNG (TestNG Framework will be used) need to be installed.
+3. The Maven plugin will come with Eclipse.
+**Note**: Rest Assured will support the BDD style of writing the test cases.
+
+---
+
+Create a workspace (C:\Users\hpk13\restAssured-workspace) and create a Maven Project.
+
+**Dependencies** to be added in pom.xml from the [MVNREPOSITORY.com](https://mvnrepository.com/) 
+
+1. restassured
+2. jsonpath
+3. json
+4. gson
+5. testNg
+6. scribejava-apis  ( used to generate the random data dynamically )
+7. json-schema-validator
+8. xml-schema-validator
+
+HTTP request:
+
+POST 
+
+GET
+
+PUT
+
+DELETE
+
+2 important things:
+
+Behavior-Driven Development Approach -
+
+**Gherkin** is a plain-text, domain-specific language used in Behaviour-Driven Development (BDD) to define software behavior in a readable, human-like format.
+
+Keyword (methods): Ex: Given-When-Then
+
+1. Feature: A description of the software functionality under test.
+2. Scenario: A specific example that illustrates a business rule.
+3. **Given:** Sets up the initial context or preconditions.
+4. **When:** Describes the specific action or event taking place.
+5. **Then:** Details the expected outcome or result.
+6. And / But: Helper keywords used to add context to preceding steps without starting a new step
+
+/*
+given()
+ content type, set cookies, add auth, add param, set headers info etc....
+
+when()
+ get, post, put, delete
+
+then()
+ validate status code, extract response, extract headers cookies & response body....
+_*/_
+
+STATIC Packages need to be imported.
+[github.com/rest-assured/rest-assured/wiki/GettingStarted#static-imports](https://github.com/rest-assured/rest-assured/wiki/GettingStarted#static-imports) 
+
+import io.restassured.RestAssured.*;
+import io.restassured.matcher.RestAssuredMatchers.*;
+import org.hamcrest.Matchers.*;
+
+"Go to app.reqres.in/api-keys to get your key",
+x-api-key: free_user_3FwGA5diBqj2akrr2Q7tQVd0QUr
+===========================================================================================================================================================================
+[YouTube Video - xIidl6Iua0o](https://www.youtube.com/watch?v=xIidl6Iua0o)
+#### Session 2: API Testing | RestAssured | Creating Post Request Payloads in Multiple Ways
+```
+How many ways we create request body
+------------------
+1) HashMap
+2) using org.json
+3) using POJO (Plain Old Java Object)
+4) using external JSON file
+```
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "John",
+      "location": "india",
+      "phone": "1234567890",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Kim",
+      "location": "US",
+      "phone": "98876543213",
+      "courses": [
+        "Python",
+        "Appium"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Smith",
+      "location": "Canada",
+      "phone": "165498765",
+      "courses": [
+        "C#",
+        "RestAPI"
+      ]
+    }
+    
+  ]
+}
+

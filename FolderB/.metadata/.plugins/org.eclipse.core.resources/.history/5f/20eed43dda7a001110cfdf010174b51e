@@ -1,0 +1,21 @@
+package day007;
+
+import org.testng.annotations.Test;
+
+import com.github.javafaker.Faker;
+
+public class FakerDataGenerator 
+
+{
+	@Test
+	void testGeneratefakedata()
+	{
+		
+		Faker faker = new Faker();
+		String fullname = faker.name().fullName();
+		String firstname = faker.name().firstName();
+		String lastname = faker.name().lastName();
+		
+	}
+	
+}

@@ -1,0 +1,29 @@
+package day008;
+import static io.restassured.RestAssured.*;
+import static io.restassured.matcher.RestAssuredMatchers.*;
+import static org.hamcrest.Matchers.*;
+
+import org.testng.annotations.Test;
+
+public class GetUser 
+{
+	@Test
+	void test_getUser()
+	{
+		
+		 String bearerToken = "e058ea7c06d1757a7ddd34fc33f256ac6f3e6c261e576c51bb29520e126947b9";
+		 
+		given()
+		.headers("Authorization", "Bearer "+ bearerToken)
+		
+		.when()
+		
+		
+		.then();
+		
+		
+		
+		
+	}
+
+}

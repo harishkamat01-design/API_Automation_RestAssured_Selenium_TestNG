@@ -1,0 +1,25 @@
+package day008;
+
+import static io.restassured.RestAssured.given;
+public class DeleteUser 
+
+{
+	void test_deleteUser()
+	{
+		String bearerToken = "e058ea7c06d1757a7ddd34fc33f256ac6f3e6c261e576c51bb29520e126947b9";
+	   	
+		   int id=0;
+	       given()                                          //in the entire response body, we need only id
+		 		 .headers("Authorization", "Bearer "+ bearerToken)
+		 		 .pathParam("id", id)
+		 		 
+		 	.when()
+		 		 .delete("https://gorest.co.in/public/v2/users/{id}")
+		 		 
+		 	.then()
+		 		 .statusCode(204)
+		 		 .log().all(); 		 
+		 		 
+	}
+
+}

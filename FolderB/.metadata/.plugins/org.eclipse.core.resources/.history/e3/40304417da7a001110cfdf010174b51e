@@ -1,0 +1,12 @@
+package day007;
+
+public class FakerDataGenerator 
+
+{
+	
+	void testGeneratefakedata()
+	{
+		
+	}
+	
+}

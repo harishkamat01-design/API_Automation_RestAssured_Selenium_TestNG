@@ -1,0 +1,172 @@
+{
+    "$schema": "http://json-schema.org/draft-06/schema#",
+    "$ref": "#/definitions/Welcome1",
+    "definitions": {
+        "Welcome1": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "Welcome2": {
+                    "$ref": "#/definitions/Welcome2"
+                },
+                "Book": {
+                    "$ref": "#/definitions/Book"
+                }
+            },
+            "required": [
+                "Book",
+                "Welcome2"
+            ],
+            "title": "Welcome1"
+        },
+        "Book": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "type": {
+                    "type": "string"
+                },
+                "additionalProperties": {
+                    "type": "boolean"
+                },
+                "properties": {
+                    "$ref": "#/definitions/BookProperties"
+                },
+                "required": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "title": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "additionalProperties",
+                "properties",
+                "required",
+                "title",
+                "type"
+            ],
+            "title": "Book"
+        },
+        "BookProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "author": {
+                    "$ref": "#/definitions/Author"
+                },
+                "category": {
+                    "$ref": "#/definitions/Author"
+                },
+                "price": {
+                    "$ref": "#/definitions/Author"
+                },
+                "title": {
+                    "$ref": "#/definitions/Author"
+                },
+                "isbn": {
+                    "$ref": "#/definitions/Author"
+                }
+            },
+            "required": [
+                "author",
+                "category",
+                "isbn",
+                "price",
+                "title"
+            ],
+            "title": "BookProperties"
+        },
+        "Author": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "type": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "type"
+            ],
+            "title": "Author"
+        },
+        "Welcome2": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "type": {
+                    "type": "string"
+                },
+                "additionalProperties": {
+                    "type": "boolean"
+                },
+                "properties": {
+                    "$ref": "#/definitions/Welcome2Properties"
+                },
+                "required": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "title": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "additionalProperties",
+                "properties",
+                "required",
+                "title",
+                "type"
+            ],
+            "title": "Welcome2"
+        },
+        "Welcome2Properties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "book": {
+                    "$ref": "#/definitions/BookClass"
+                }
+            },
+            "required": [
+                "book"
+            ],
+            "title": "Welcome2Properties"
+        },
+        "BookClass": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "type": {
+                    "type": "string"
+                },
+                "items": {
+                    "$ref": "#/definitions/Items"
+                }
+            },
+            "required": [
+                "items",
+                "type"
+            ],
+            "title": "BookClass"
+        },
+        "Items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+                "$ref": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "$ref"
+            ],
+            "title": "Items"
+        }
+    }
+}

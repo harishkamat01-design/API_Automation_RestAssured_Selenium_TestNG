@@ -1,0 +1,25 @@
+package day006;
+import static io.restassured.RestAssured.*;
+import static io.restassured.matcher.RestAssuredMatchers.*;
+import static org.hamcrest.Matchers.*;
+import io.restassured.module.jsv.JsonSchemaValidator;
+import org.testng.annotations.Test;
+
+public class JSONSchemaValidation 
+{
+	@Test
+	void validateJSONSchema()
+	{
+		// This method will be used to validate JSON schema
+		given()
+		
+		.when()
+				.get("https://localhost:3000/dimensions")
+		.then()
+			
+				.assertThat()
+				.body(JSONSchemaValidator.matchesJsonSchemaInClasspath("storeJSONSchema.json"));
+		
+	}
+
+}

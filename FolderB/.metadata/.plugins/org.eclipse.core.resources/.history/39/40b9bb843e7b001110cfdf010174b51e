@@ -1,0 +1,31 @@
+package day008;
+import static io.restassured.RestAssured.*;
+import static io.restassured.matcher.RestAssuredMatchers.*;
+import static org.hamcrest.Matchers.*;
+
+import org.json.JSONObject;
+
+import com.github.javafaker.Faker;
+
+public class CreateUser 
+{
+	
+   void test_createUser()
+   {
+	   //creation of the data is important here
+	   Faker faker = new Faker();
+	   
+	   JSONObject data = new JSONObject();
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+   }
+   
+}
